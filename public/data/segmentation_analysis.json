@@ -1,63 +1,43 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Yeast Type": {
+      "Conventional Distillery Yeast": {},
+      "High-Performance / Stress-Tolerant Yeast": {},
+      "Genetically Modified / Bioengineered Yeast": {},
+      "Specialized 2G Cellulosic Yeast": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Enzyme Type": {
+      "Amylolytic Enzymes": {
+        "Glucoamylase (GA)": {},
+        "Pullulanase (Debranching)": {},
+        "α-Amylase": {}
+      },
+      "Sucrase Family Enzymes": {
+        "Invertase": {},
+        "Others (Pectinase etc.)": {},
+        "α-Glucosidase": {}
+      },
+      "Cellulosic Ethanol Enzymes (2G)": {
+        "Cellulases": {},
+        "Hemicellulases": {},
+        "Others (Mannanases etc.)": {}
+      },
+      "Fermentation Support Enzymes": {
+        "Others (Dextranase. Etc.)": {},
+        "Proteases": {},
+        "Yeast-enhancement blends": {}
+      },
+      "Others (Laccases, Peroxidases etc.)": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
-    },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By End-User": {
+      "Stand-Alone Grain-Based Distilleries": {},
+      "Sugar-Integrated Molasses / Cane Juice Distilleries": {},
+      "Dual-Feed / Hybrid Sugar-Grain Distilleries": {},
+      "Stand-Alone Industrial Alcohol Distilleries": {},
+      "2G / Advanced Bioethanol Plants": {}
     },
     "By Region": {
-      "North America": {
-        "U.S.": {},
-        "Canada": {}
-      },
-      "Europe": {
-        "U.K.": {},
-        "Germany": {},
-        "Italy": {},
-        "France": {},
-        "Spain": {},
-        "Russia": {},
-        "Rest of Europe": {}
-      },
-      "Asia Pacific": {
-        "China": {},
-        "India": {},
-        "Japan": {},
-        "South Korea": {},
-        "ASEAN": {},
-        "Australia": {},
-        "Rest of Asia Pacific": {}
-      },
-      "Latin America": {
-        "Brazil": {},
-        "Argentina": {},
-        "Mexico": {},
-        "Rest of Latin America": {}
-      },
-      "Middle East & Africa": {
-        "GCC": {},
-        "South Africa": {},
-        "Rest of Middle East & Africa": {}
-      }
+      "India": {}
     }
   }
 }

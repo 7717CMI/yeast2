@@ -74,7 +74,7 @@ function getDefaultFilters(data: ComparisonData | null): FilterState {
     geographies: [],
     segments: [],
     segmentType: '',
-    yearRange: [2021, 2033],
+    yearRange: [2020, 2032],
     dataType: 'value',
     viewMode: 'segment-mode',
     businessType: undefined,
